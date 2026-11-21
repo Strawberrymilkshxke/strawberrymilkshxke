@@ -76,6 +76,9 @@ $${\color{#ff427d}✦:\space Heian\space Sukuna\space Ryomen\space -\space Jujut
 
 $${\color{#ff427d}✦:\space Mafioso\space -\space Forsaken}$$
 
+$${\color{#ff427d}✦:\space Silent\space Salt\space Cookie \space -\space Cookie\space Run\space Kingdom}$$
+
+
 <img src="https://64.media.tumblr.com/dfd757d065d4a6b4e6f29fd77582218e/457ff36b63a79b57-e3/s1280x1920/88663c6970394e0f0a95b44416d203783041485b.pnj" width="1000">
 
 $${\color{#ff0755}♡:I\space might \space be \space \space a \space problem \space for \space you \space once \space we \space will \space be \space friends \space - i \space am \space extremely \space clingy \space often \space which \space i \space am \space really \space sorry \space-}$$
