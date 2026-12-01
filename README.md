@@ -3,14 +3,6 @@
 
 <div align="center">
 <img width="350" src="https://i.postimg.cc/6qWpzQ6B/obraz-2026-10-23-210325476.png">
- 
-</div>
- 
-<div align="center">
- 
-$${\color{#ff0755}✦:made\space by\space nyankit}$$
-
-</div>
 
 <div align="center">
 <img width="500" src="https://64.media.tumblr.com/d74e1ecfdd3c443ff8e02376e9a2b1ad/0c2ec245ca7fd467-6f/s400x600/a6ee79d784b6faf018111106c9becba66f7820af.gifv">
@@ -135,14 +127,6 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 <img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
 
 <p align="center">
-      <img src="https://i.postimg.cc/6qwBrVzb/obraz-2026-08-20-221922535.png" width="320"> <img src="https://i.postimg.cc/ncFHMkXV/gimmick-jv6b6gza4cloyfe.png" width="350">
-</p>
-
-> ^ Ren art made by [@nyankit](https://github.com/nyankit) !!!♡
-
-<img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
-
-<p align="center">
        <img src="https://i.postimg.cc/HL1GnVcp/obraz-2026-09-07-235433079.png" width="400"><img src="https://i.postimg.cc/bJqK0W9s/obraz-2026-09-07-235446488.png" width="250">
 </p>
 
@@ -184,30 +168,6 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 <img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
 
 <p align="center">
-      <img src="https://i.postimg.cc/rm8pMrQ6/gimmick-jk0j41quxz7mp4d.png" width="450">
-</p>
-
-> ^ Ren art made by [@nyankit](https://github.com/nyankit) !!!♡
-
-<img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
-
-<p align="center">
-      <img src="https://i.postimg.cc/26bzxNj1/obraz-2026-09-12-131309995.png" width="341"><img src="https://i.postimg.cc/zvT89wgq/obraz-2026-09-12-131342081.png" width="404">
-</p>
-
-> ^ ren x doctor made by [@nyankit](https://github.com/nyankit) !!!♡
-
-<img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
-
-<p align="center">
- <img src="https://i.postimg.cc/65Ss007v/obraz-2026-09-17-211920084.png" width="250">
-</p>
-
-> ^ Art of Anatole Val (My GI oc) made by [@nyankit](https://github.com/nyankit) !!!
-
-<img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
-
-<p align="center">
       <img src="https://i.postimg.cc/1zsvcnKy/obraz-2026-09-17-212218549.png" width="450">
 </p>
 
@@ -220,16 +180,6 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 </p>
 
 > ^ made by [Amia the biggest cyno and cynari lover!](https://github.com/hearts4cyno) !!!♡
-
-<img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
-
-<p align="center">
-<img width="396" alt="image" src="https://github.com/user-attachments/assets/f2e4e989-c158-4428-83e0-4a554ba46bc9" /><img width="386" alt="image" src="https://github.com/user-attachments/assets/b4cb55b7-411b-4a8f-ab04-129055f7999f" />
-
-<img width="363" alt="image" src="https://github.com/user-attachments/assets/b20b4504-5136-4a10-be4e-511676a10cc8" /><img width="340" alt="image" src="https://github.com/user-attachments/assets/fe557d53-7118-4636-a280-3c7ab59ce2ae" />
- </p>
-
-> ^ Art of Anatole Val (My GI oc) And Ren made by [@nyankit](https://github.com/nyankit) !!!
 
 <img src="https://64.media.tumblr.com/efab2b7eb390cb9234b5eb91883f482a/66a26a7e95717e61-61/s2048x3072/0bbd2abc9618fa8b6849296ca9bafc2ecd27de94.gifv" width="500">
 
