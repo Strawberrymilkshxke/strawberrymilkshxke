@@ -3,7 +3,7 @@
 <div align="left">
 <img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="350">
  
-<div align="center">
+<div align="right">
  
 $${\color{#ff0755}◞\space ꒰\space passionate\space about\space my\space husbands\space !\space 𐑺}$$
 $${\color{#ff0755}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any\space pronouns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
