@@ -5,8 +5,11 @@
 $${\color{#ff0755}◞\space ꒰\space passionate\space about\space my\space husbands\space !\space 𐑺}$$
 $${\color{#ff0755}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any\space pronouns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
 $${\color{#ff0755}✦:\space ⭑:\space⠀  ⠀ISFP:\space⠀₊:\space    :\space („ᵕᴗᵕ„):\space 🍓💉}$$
-$${\color{#ff0755}\space             ───୨ৎ───}$$
- 
+
+</div>
+
+<div align="center">
+<img src="https://64.media.tumblr.com/252dd494e5b2ed5ced70cba8f1948fe7/bffbd2ab6e02ef27-a2/s2048x3072/a8e4b9d8457ac2f5ac5d864cbd48354d661bf7de.pnj" width="250">
 </div>
 
 
@@ -93,12 +96,6 @@ $${\color{#ff0755}@hearts4cyno}$$
 <div align="center">
 <img src="https://64.media.tumblr.com/c6ef976aebee6f2249d2cda552b5fe3b/154893d0f56505cd-8b/s2048x3072/40d19df3513d5c044f6cdd13d84e6fd73fb0bef8.pnj" width="450">
 </div>
-
-
-<div align="center">
-<img src="https://64.media.tumblr.com/252dd494e5b2ed5ced70cba8f1948fe7/bffbd2ab6e02ef27-a2/s2048x3072/a8e4b9d8457ac2f5ac5d864cbd48354d661bf7de.pnj" width="250">
-</div>
-
 
 <div align="center">
 <img src="https://github.com/user-attachments/assets/9011fe77-d495-4f95-8ad9-6cf470fab9e9" width="450">
