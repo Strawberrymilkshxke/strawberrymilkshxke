@@ -5,36 +5,6 @@
 </div>
 
 <div align="center">
- 
-[<img src="https://i.postimg.cc/XJwTqcbg/obraz-2026-10-23-212749361.png" width="200">](https://strawberrymedicine.straw.page)
-[<img src="https://i.postimg.cc/zv76Sz31/obraz-2026-10-23-212805370.png" width="200">](https://en.pronouns.page/@strawberryshxke) 
-[<img src="https://i.postimg.cc/xTjWjzFf/obraz-2026-10-23-212826855.png" width="200">](https://strawberrymilkshxke.atabook.org)
-
- 
-[<img src="https://i.postimg.cc/BQZNDP9Q/obraz-2026-10-08-145011664.png" width="250">](https://x.com/Strawbxrrymlk)[<img src="https://i.postimg.cc/GmVjZMBD/obraz-2026-10-08-145101181.png" width="250">](https://x.com/ThrainsWifee)
- 
-</div>
-
-<div align="center">
- <img width="1000" src="https://64.media.tumblr.com/22ed6aefb1725f337b47719bd38a8c57/3c82bac22094e1b9-70/s2048x3072/adb743d363fe6ba208101e127cd66c7ba91a744f.pnj">
-</div>
-
-<div align="center">
- <img width="450" src="https://github.com/user-attachments/assets/5809db02-f4f5-4a0d-8b3d-a4a9cabf9e53">
-</div>
-
-<div align="center">
- 
-$${\color{#ff0755}✦:made\space by\space my\space wifey,}$$
-$${\color{#ff0755}@hearts4cyno}$$
-
-</div>
-
-<div align="center">
-<img src="https://64.media.tumblr.com/c6ef976aebee6f2249d2cda552b5fe3b/154893d0f56505cd-8b/s2048x3072/40d19df3513d5c044f6cdd13d84e6fd73fb0bef8.pnj" width="450">
-</div>
-
-<div align="center">
 <details> <summary>$${\color{#ff0755}About \space me \space a \space bit!}$$</summary>
 
 <img src="https://64.media.tumblr.com/e0cc6e02b6b9684bc3f5c874fc82f91b/3d224e2cf7da5854-5b/s2048x3072/6d5954030305847f7d879a8af2569aa00bbc0ab6.pnj" width="500">
@@ -86,6 +56,38 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 
 
 </details> </div>
+
+
+<div align="center">
+ 
+[<img src="https://i.postimg.cc/XJwTqcbg/obraz-2026-10-23-212749361.png" width="200">](https://strawberrymedicine.straw.page)
+[<img src="https://i.postimg.cc/zv76Sz31/obraz-2026-10-23-212805370.png" width="200">](https://en.pronouns.page/@strawberryshxke) 
+[<img src="https://i.postimg.cc/xTjWjzFf/obraz-2026-10-23-212826855.png" width="200">](https://strawberrymilkshxke.atabook.org)
+
+ 
+[<img src="https://i.postimg.cc/BQZNDP9Q/obraz-2026-10-08-145011664.png" width="250">](https://x.com/Strawbxrrymlk)[<img src="https://i.postimg.cc/GmVjZMBD/obraz-2026-10-08-145101181.png" width="250">](https://x.com/ThrainsWifee)
+ 
+</div>
+
+<div align="center">
+ <img width="1000" src="https://64.media.tumblr.com/22ed6aefb1725f337b47719bd38a8c57/3c82bac22094e1b9-70/s2048x3072/adb743d363fe6ba208101e127cd66c7ba91a744f.pnj">
+</div>
+
+<div align="center">
+ <img width="450" src="https://github.com/user-attachments/assets/5809db02-f4f5-4a0d-8b3d-a4a9cabf9e53">
+</div>
+
+<div align="center">
+ 
+$${\color{#ff0755}✦:made\space by\space my\space wifey,}$$
+$${\color{#ff0755}@hearts4cyno}$$
+
+</div>
+
+<div align="center">
+<img src="https://64.media.tumblr.com/c6ef976aebee6f2249d2cda552b5fe3b/154893d0f56505cd-8b/s2048x3072/40d19df3513d5c044f6cdd13d84e6fd73fb0bef8.pnj" width="450">
+</div>
+
 
 <div align="center">
 <img src="https://64.media.tumblr.com/252dd494e5b2ed5ced70cba8f1948fe7/bffbd2ab6e02ef27-a2/s2048x3072/a8e4b9d8457ac2f5ac5d864cbd48354d661bf7de.pnj" width="250">
