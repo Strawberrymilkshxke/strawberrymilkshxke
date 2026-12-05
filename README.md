@@ -66,6 +66,9 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 
 </details> </div>
 
+<div align="left">
+<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="450">
+</div>
 
 <div align="center">
  
