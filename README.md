@@ -67,9 +67,7 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 </details> </div>
 
 <div align="left">
-<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="200">
-
- <div align="center">
+<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="200"> <div align="right">
  
 [<img src="https://i.postimg.cc/XJwTqcbg/obraz-2026-10-23-212749361.png" width="200">](https://strawberrymedicine.straw.page)
 [<img src="https://i.postimg.cc/zv76Sz31/obraz-2026-10-23-212805370.png" width="200">](https://en.pronouns.page/@strawberryshxke) 
