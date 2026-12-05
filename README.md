@@ -9,7 +9,10 @@ $${\color{#ff0755}✦:\space ⭑:\space⠀  ⠀ISFP:\space⠀₊:\space    :\spa
 </div>
 
 <div align="center">
-<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="250"
+ 
+<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="250">
+
+<img src="https://github.com/user-attachments/assets/49aac7d7-b143-40bf-ac22-528316369394" width="250">
  
 </div>
 
