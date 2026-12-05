@@ -74,7 +74,7 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 [<img src="https://i.postimg.cc/xTjWjzFf/obraz-2026-10-23-212826855.png" width="200">](https://strawberrymilkshxke.atabook.org)
 
  
-[<img src="https://i.postimg.cc/BQZNDP9Q/obraz-2026-10-08-145011664.png" width="250">](https://x.com/Strawbxrrymlk)[<img src="https://i.postimg.cc/GmVjZMBD/obraz-2026-10-08-145101181.png" width="250">](https://x.com/ThrainsWifee)
+[<img src="https://github.com/user-attachments/assets/dc89db10-2601-4a5f-9a75-2ae117e4c6bb" width="250">](https://x.com/Strawbxrrymlk)[<img src="https://github.com/user-attachments/assets/7f9a9ae2-d851-4cc8-8785-8e37d443a35b" width="250">](https://x.com/ThrainsWifee)
  
 </div>
 
