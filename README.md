@@ -1,12 +1,16 @@
  <img src="https://64.media.tumblr.com/2d4894d08f4855c3ee2d95cdefa7487e/4ab9a8694513e790-c8/s2048x3072/2ee99fde919b06a19fc55683ce5a09b71fa6178e.pnj" width="1000">
  
-<div align="left">
-<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="350"
+<div align="center">
  
 $${\color{#ff0755}◞\space ꒰\space passionate\space about\space my\space husbands\space !\space 𐑺}$$
 $${\color{#ff0755}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any\space pronouns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
 $${\color{#ff0755}✦:\space ⭑:\space⠀  ⠀ISFP:\space⠀₊:\space    :\space („ᵕᴗᵕ„):\space 🍓💉}$$
 
+</div>
+
+<div align="center">
+<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="250"
+ 
 </div>
 
 <div align="center">
