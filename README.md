@@ -1,7 +1,9 @@
  <img src="https://64.media.tumblr.com/2d4894d08f4855c3ee2d95cdefa7487e/4ab9a8694513e790-c8/s2048x3072/2ee99fde919b06a19fc55683ce5a09b71fa6178e.pnj" width="1000">
  
-<div align="center">
+<div align="left">
+<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="350">
  
+<div align="right">
 $${\color{#ff0755}◞\space ꒰\space passionate\space about\space my\space husbands\space !\space 𐑺}$$
 $${\color{#ff0755}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any\space pronouns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
 $${\color{#ff0755}✦:\space ⭑:\space⠀  ⠀ISFP:\space⠀₊:\space    :\space („ᵕᴗᵕ„):\space 🍓💉}$$
@@ -65,15 +67,6 @@ $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space yo
 
 
 </details> </div>
-
-<div align="left">
-<img src="https://static.wikia.nocookie.net/crush-crush/images/e/ed/Abby_Sprite_Happy.png/revision/latest/scale-to-width-down/1000?cb=20240821053557" width="200"> <div align="right">
- 
-[<img src="https://i.postimg.cc/XJwTqcbg/obraz-2026-10-23-212749361.png" width="200">](https://strawberrymedicine.straw.page)
-[<img src="https://i.postimg.cc/zv76Sz31/obraz-2026-10-23-212805370.png" width="200">](https://en.pronouns.page/@strawberryshxke) 
-[<img src="https://i.postimg.cc/xTjWjzFf/obraz-2026-10-23-212826855.png" width="200">](https://strawberrymilkshxke.atabook.org)
-
-</div>
 
 <div align="center">
  
