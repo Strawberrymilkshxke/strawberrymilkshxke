@@ -5,6 +5,14 @@
 </div>
 
 <div align="center">
+$${\color{#ff0755}✦:\space◞\space ꒰\space #passionate\space about\space my\space husbands\space !\space 𐑺}$$
+$${\color{#ff0755}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any prns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
+๋࣭$${\color{#ff0755}✦:\space ⭑:\space⠀  ⠀ISFP:\space⠀₊:\space    #:\space („ᵕᴗᵕ„):\space 🍓💉}$$
+$${\color{#ff0755}✦:\space             ───୨ৎ───}$$
+</div>
+
+
+<div align="center">
 <details> <summary>$${\color{#ff0755}About \space me \space a \space bit!}$$</summary>
 
 <img src="https://64.media.tumblr.com/e0cc6e02b6b9684bc3f5c874fc82f91b/3d224e2cf7da5854-5b/s2048x3072/6d5954030305847f7d879a8af2569aa00bbc0ab6.pnj" width="500">
