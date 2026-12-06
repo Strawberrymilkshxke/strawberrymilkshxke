@@ -2,7 +2,7 @@
  
 <div align="center">
  
-$${\color{#ff0755}◞\space ꒰\space passionate\space about\space my\space husbands\space !\space 𐑺}$$
+$${\color{#ff0755}◞\space ꒰\space I\space do\space not\space support\space my\space f/os\space actions.\space𐑺}$$
 $${\color{#ff0755}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any\space pronouns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
 $${\color{#ff0755}✦:\space ⭑:\space⠀  ⠀ISFP:\space⠀₊:\space    :\space („ᵕᴗᵕ„):\space 🍓💉}$$
 
