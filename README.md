@@ -53,7 +53,10 @@ $${\color{#ff427d}✦:\space Mafioso\space -\space Forsaken}$$
 
 $${\color{#ff427d}✦:\space Silent\space Salt\space Cookie \space -\space Cookie\space Run\space Kingdom}$$
 
-<img src="https://media.discordapp.net/attachments/1568647229449699498/1578390211954483220/Untitled334_20261204125121.png" width="250">
+<img src="https://i.postimg.cc/1RHcPmWK/obraz-2026-12-06-153158051.png" width="700">
+
+<img src="https://i.postimg.cc/d3p0vZgF/obraz-2026-12-06-153252941.png" width="700">
+
 
 <img src="https://64.media.tumblr.com/dfd757d065d4a6b4e6f29fd77582218e/457ff36b63a79b57-e3/s1280x1920/88663c6970394e0f0a95b44416d203783041485b.pnj" width="1000">
 
