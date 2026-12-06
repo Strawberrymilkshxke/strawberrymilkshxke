@@ -35,27 +35,11 @@ $${\color{#ff0755}I\space use\space Yumeshipping\space as\space coping-mechanism
 
 <img src="https://64.media.tumblr.com/a7093fa278678da31de13b57e93d7457/7e7ef783eb614239-cf/s2048x3072/42c2ca9c590e309e7c7a2d4a1e9ead8ffb04b9d0.pnj" width="450">
 
-$${\color{#ff427d}♡:\space Doctor\space -\space The\space Freak\space Circus}$$
-
-$${\color{#ff427d}♡:\space Capitano\space -\space Genshin\space Impact}$$
-
-$${\color{#ff427d}♡:\space Soulvester\space -\space Dandy'sn\space World}$$
-
-$${\color{#ff427d}♡:\space Jestyn\space -\space Kingdom\space of\space Marionettes}$$
-
-$${\color{#ff427d}♡:\space Simon\space "Ghost"\space Riley\space -\space Call\space of\space duty}$$
-
-$${\color{#ff427d}♡:\space König\space -\space Call\space of\space duty}$$
-
-$${\color{#ff427d}✦:\space Heian\space Sukuna\space Ryomen\space -\space Jujutsu\space Kaisen}$$
-
-$${\color{#ff427d}✦:\space Mafioso\space -\space Forsaken}$$
-
-$${\color{#ff427d}✦:\space Silent\space Salt\space Cookie \space -\space Cookie\space Run\space Kingdom}$$
-
 <img src="https://i.postimg.cc/1RHcPmWK/obraz-2026-12-06-153158051.png" width="700">
 
 <img src="https://i.postimg.cc/d3p0vZgF/obraz-2026-12-06-153252941.png" width="700">
+
++ nauseaxe_404 !
 
 
 <img src="https://64.media.tumblr.com/dfd757d065d4a6b4e6f29fd77582218e/457ff36b63a79b57-e3/s1280x1920/88663c6970394e0f0a95b44416d203783041485b.pnj" width="1000">
