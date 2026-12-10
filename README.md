@@ -42,17 +42,6 @@ $${\color{#ff0755}I\space use\space Yumeshipping\space as\space coping-mechanism
 
 <img src="https://64.media.tumblr.com/dfd757d065d4a6b4e6f29fd77582218e/457ff36b63a79b57-e3/s1280x1920/88663c6970394e0f0a95b44416d203783041485b.pnj" width="1000">
 
-$${\color{#ff0755}♡:I\space might \space be \space \space a \space problem \space for \space you \space once \space we \space will \space be \space friends \space - i \space am \space extremely \space clingy \space often \space which \space i \space am \space really \space sorry \space-}$$
-$${\color{#ff0755}i \space love \space attention \space and \space hugs! \space I \space often \space adapt \space personality \space or \space behaviour \space of \space characters \space i \space use \space cosplay \space currently}$$
-$${\color{#ff0755}i \space am \space a \space really \space shy \space person \space underneath, \space I \space can \space be \space easily \space triggered \space by \space smallest \space stuff \space but \space hardly \space ever.}$$
-$${\color{#ff0755}please \space never \space take \space my \space silly \space behaviour \space seriously, \space i \space love \space to \space joke \space a \space lot \space esp \space its \space my \space cope \space mechanism \space with \space stress}$$
-$${\color{#e94b6c}Please \space remember \space I \space am \space a \space really \space awkward \space and \space shy \space person \space even \space after \space becoming \space friends.}$$
-$${\color{#e94b6c}i \space can \space easily \space get \space attached \space to \space someone \space making \space me \space really \space annoying \space to \space be \space around. \space I \space never \space come \space to \space c+h \space first, \space because}$$
-$${\color{#e94b6c}I \space do \space not \space want \space to \space be \space a \space burden \space to \space you.}$$
-$${\color{#ff0755}Did\space I\space mention\space I\space love\space cuddles?\space especially\space when\space I\space am\space getting\space covered,\space it\space is\space just\space comforting\space for\space me.♡}$$
-
-<img src="https://64.media.tumblr.com/1a5c676be172f6fc33c72cbee64c7813/3d224e2cf7da5854-1f/s2048x3072/f95379ba651f273f7cfa123ae91de9c21c1702e9.pnj" width="450">
-
 $${\color{#ff0755}♡:please\space do\space not\space interact\space if\space you\space like}$$ $${\color{#ff0755}Jimmy(mouthwashing),\space TCOOAL,\space Mavuitano,\space Varflins,\space Pierrot-X-Harlequin(orCanonxCanonTFC)\space etc.}$$ 
 
 <img src="https://64.media.tumblr.com/d0c366e9a3545da155b6b9cb43f683d7/457ff36b63a79b57-16/s1280x1920/55f7634720c4b79507690590afe8cd8a46b0a8f6.pnj" width="1000">
