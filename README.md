@@ -30,7 +30,6 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 
 <div align="right">
  
-[<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymedicine.straw.page) <img src="https://github.com/user-attachments/assets/a20627ca-62c9-4ad5-8f0c-8056af4fdbca" width="300">
+[<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymedicine.straw.page) <img src="https://github.com/user-attachments/assets/ba9156ac-a364-4a6e-9ad1-d0974b32b368" width="500">
 </div>
-
 
