@@ -17,6 +17,7 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 <div align="center">
 <details> <summary>$${\color{#ff0755}About \space me \space a \space bit!}$$</summary>
 
+.
 
 <img src="https://64.media.tumblr.com/48fcb563f13bc661343bf49fdba9c79d/5ffe864cc72d3596-5c/s100x200/6810634d4d1702eb224f61901bdd3a9cb0e2a4a0.jpg" width="100">
  
