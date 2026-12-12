@@ -16,7 +16,7 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 <div align="center">
 
 # $${\color{#ff0056}𝓜𝓨\space  𝓢𝓤𝓟𝓔𝓡𝓢𝓣𝓐𝓡\space  !}$$
-<img src="https://i.pinimg.com/736x/d3/12/9c/d3129c3c1ebe41b507e41cd0f3fff400.jpg" width="350">
+<img src="https://i.pinimg.com/1200x/4f/ca/7f/4fca7f48aea445f13c8d700728d54451.jpg" width="1000">
 
 </div>
 <div align="left">
