@@ -16,9 +16,10 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 <div align="center">
 
 # $${\color{#ff0056}𝓜𝓨\space  𝓢𝓤𝓟𝓔𝓡𝓢𝓣𝓐𝓡\space  !}$$
-<img src="https://i.pinimg.com/1200x/4f/ca/7f/4fca7f48aea445f13c8d700728d54451.jpg" width="1000">
+<img src="https://github.com/user-attachments/assets/4e4dfa62-a545-47a2-94ca-1cebabb3d09b" width="700">
 
 </div>
+
 <div align="left">
 
 <img src="https://github.com/user-attachments/assets/fd8acf5a-b5b2-44c8-bfa6-d796c148a67a" width="350"> [<img src="https://github.com/user-attachments/assets/7f378eb4-539e-4964-9fd9-a72471d44999" width="300">](https://strawberrymedicine.straw.page)
@@ -31,9 +32,12 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 
 <div align="right">
  
-[<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymedicine.straw.page) <img src="https://github.com/user-attachments/assets/ba9156ac-a364-4a6e-9ad1-d0974b32b368" width="300">
+[<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymedicine.straw.page) <img src="https://github.com/user-attachments/assets/4bcceaa2-7c5b-4d29-9fe5-e78ebe0d9663" width="300">
 </div>
 
- <img src="https://github.com/user-attachments/assets/6b4f400d-c7f4-4254-8cc9-18367f400f5e" width="1000">
+<img src="https://i.pinimg.com/1200x/4f/ca/7f/4fca7f48aea445f13c8d700728d54451.jpg" width="1000">
+
+<img src="https://github.com/user-attachments/assets/6b4f400d-c7f4-4254-8cc9-18367f400f5e" width="1000">
+
 
 
