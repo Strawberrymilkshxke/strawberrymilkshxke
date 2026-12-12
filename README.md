@@ -20,5 +20,5 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 
 <div align="left">
 
-<img src="https://github.com/user-attachments/assets/fd8acf5a-b5b2-44c8-bfa6-d796c148a67a" width="450"> [<img src="https://github.com/user-attachments/assets/7f378eb4-539e-4964-9fd9-a72471d44999" width="400">](https://strawberrymedicine.straw.page)
+<img src="https://github.com/user-attachments/assets/fd8acf5a-b5b2-44c8-bfa6-d796c148a67a" width="250"> [<img src="https://github.com/user-attachments/assets/7f378eb4-539e-4964-9fd9-a72471d44999" width="250">](https://strawberrymedicine.straw.page)
 </div>
