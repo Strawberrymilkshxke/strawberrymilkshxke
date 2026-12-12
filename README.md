@@ -10,7 +10,7 @@ $${\color{#ff0755}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 
 <div align="center">
 
-<img src="https://64.media.tumblr.com/06c4fd6a5bb2b3ce6de334e11437652a/d5fb3c05e7c3fccc-0e/s2048x3072/4586a247504711cb992132ff0022b6c7e6626151.pnj" width="250">
+<img src="https://64.media.tumblr.com/06c4fd6a5bb2b3ce6de334e11437652a/d5fb3c05e7c3fccc-0e/s2048x3072/4586a247504711cb992132ff0022b6c7e6626151.pnj" width="700">
 </div>
 
 
