@@ -17,6 +17,7 @@ $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀�
 <div align="center">
 <details> <summary>$${\color{#ff0755}About \space me \space a \space bit!}$$</summary>
 
+
 <img src="https://64.media.tumblr.com/48fcb563f13bc661343bf49fdba9c79d/5ffe864cc72d3596-5c/s100x200/6810634d4d1702eb224f61901bdd3a9cb0e2a4a0.jpg" width="100">
  
 $${\color{#ff0755}✦:I\space am\space a\space nonsharing\space yume,\space but\space I\space do\space not\space mind\space doubles\space at\space all.\space As\space long\space as\space they\space are\space not\space trying}$$
@@ -27,7 +28,8 @@ $${\color{#ff0755}The\space F/o\space loves\space us\space both.\space No\space 
 
 $${\color{#ff0755}I\space use\space Yumeshipping\space as\space coping-mechanism.\space My\space F/Os\space give\space me\space so\space much\space comfort,\space so\space please\space don't\space be\space weird\space about\space it\space around\space me.}$$
 
-<img src="https://64.media.tumblr.com/4d08713ee807488e6d19ec9c0a58368d/5ffe864cc72d3596-f6/s100x200/80628d36e6a5026ad94f8e03a0d0934d13dc2e3a.pnj" width="100"> 
+<img src="https://64.media.tumblr.com/4d08713ee807488e6d19ec9c0a58368d/5ffe864cc72d3596-f6/s100x200/80628d36e6a5026ad94f8e03a0d0934d13dc2e3a.pnj" width="100">
+
 
 <img src="https://i.postimg.cc/1RHcPmWK/obraz-2026-12-06-153158051.png" width="700">
 
