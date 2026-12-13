@@ -57,7 +57,7 @@ $${\color{#ff0755}I\space use\space Yumeshipping\space as\space coping-mechanism
 
 <div align="right">
  
-[<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymedicine.straw.page) <img src="https://github.com/user-attachments/assets/9b6573e8-e643-4f0d-bda2-f869895f068b" width="250">
+[<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymilkshxke.atabook.org) <img src="https://github.com/user-attachments/assets/9b6573e8-e643-4f0d-bda2-f869895f068b" width="250">
 </div>
 
 <img src="https://github.com/user-attachments/assets/6b4f400d-c7f4-4254-8cc9-18367f400f5e" width="1000">
