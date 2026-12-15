@@ -1,10 +1,9 @@
  <img src="https://64.media.tumblr.com/2d4894d08f4855c3ee2d95cdefa7487e/4ab9a8694513e790-c8/s2048x3072/2ee99fde919b06a19fc55683ce5a09b71fa6178e.pnj" width="1000">
 
  <div align="center">
-<img src="https://github.com/user-attachments/assets/94509781-de84-45c6-bcfd-cbf502bf84e8" width="200">
+<img src="https://github.com/user-attachments/assets/2abc7048-ae91-473e-98ed-f5a2847480a8" width="250">
  
  </div>
-
  
 <div align="center">
  
