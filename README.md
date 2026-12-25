@@ -34,7 +34,7 @@ ${\color{#ff0056}\text{The F/o loves us both. No One IS the favourite one. We Al
 
 <img src="https://64.media.tumblr.com/17f46c31faf9154e2dc4f9cc7a52433f/5ffe864cc72d3596-e5/s100x200/0154f18aa51361ff54a5db73005887128ceafa85.gifv" width="100"> 
 
-$${\color{#ff0755}I\space use\space Yumeshipping\space as\space coping-mechanism.\space My\space F/Os\space give\space me\space so\space much\space comfort,\space so\space please\space don't\space be\space weird\space about\space it\space around\space me.}$$
+${\color{#ff0056}\text{I use Yumeshipping as coping-mechanism. My F/Os give me so much comfort, so please don't be weird about it around me.}}$
 
 <img src="https://64.media.tumblr.com/4d08713ee807488e6d19ec9c0a58368d/5ffe864cc72d3596-f6/s100x200/80628d36e6a5026ad94f8e03a0d0934d13dc2e3a.pnj" width="100">
 
