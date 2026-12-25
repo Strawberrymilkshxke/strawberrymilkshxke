@@ -27,10 +27,10 @@ ${\color{#ff0056}\text{✦ : Ren !   ISFP , („ᵕᴗᵕ„) }}$
 .
 
 <img src="https://64.media.tumblr.com/48fcb563f13bc661343bf49fdba9c79d/5ffe864cc72d3596-5c/s100x200/6810634d4d1702eb224f61901bdd3a9cb0e2a4a0.jpg" width="100">
+
+${\color{#ff0056}\text{✦: I am a nonsharing yume but i do not mind doubles at all! As long as theyre not trying to make themselves a bigger fan of the f/o more than me.}}$
  
-$${\color{#ff0755}✦:I\space am\space a\space nonsharing\space yume,\space but\space I\space do\space not\space mind\space doubles\space at\space all.\space As\space long\space as\space they\space are\space not\space trying}$$
-$${\color{#ff0755}to\space make\space themselves\space a\space bigger\space fan\space of\space the\space f/o\space more\space than\space me.}$$
-$${\color{#ff0755}The\space F/o\space loves\space us\space both.\space No\space One\space IS\space the\space favourite\space one.\space We\space All\space Are\space CANON!\space ily\space all\space yumes<3}$$
+${\color{#ff0056}\text{The F/o loves us both. No One IS the favourite one. We All Are CANON! ily all yumes<3}}$
 
 <img src="https://64.media.tumblr.com/17f46c31faf9154e2dc4f9cc7a52433f/5ffe864cc72d3596-e5/s100x200/0154f18aa51361ff54a5db73005887128ceafa85.gifv" width="100"> 
 
