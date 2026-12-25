@@ -7,8 +7,10 @@
  
 <div align="center">
  
- ${\color{#ff0056}\text{i luv ma boyfriend nick soosoo much !.}}$
- 
+${\color{#ff0056}\text{◞꒰I do not support my f/os actions!}}$
+${\color{#ff0056}\text{✦:  𝜗ৎ:any pronouns𓈒: 13/03𓈒: 18yo𓈒: ᢉ𐭩 }}$
+${\color{#ff0056}\text{✦: Ren ! ISFP , („ᵕᴗᵕ„) }}$
+
 $${\color{#ff0056}◞\space ꒰\space I\space do\space not\space support\space my\space f/os\space actions.\space𐑺}$$
 $${\color{#ff0056}✦:\space⠀     ⠀.:\space 𝜗ৎ:\space any\space pronouns:\space⠀𓈒:\space  13/03:\space⠀𓈒:\space⠀18yo:\space  ᢉ𐭩}$$
 $${\color{#ff0056}✦:\space ⭑:\space⠀Ren\space !\space  ⠀ISFP:\space⠀₊:\space    :\space („ᵕᴗᵕ„):\space :strawberry::syringe:}$$
