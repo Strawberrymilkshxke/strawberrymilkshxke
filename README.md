@@ -13,6 +13,8 @@ ${\color{#ff0056}\text{✦ :  𝜗ৎ:    any pronouns𓈒:   13/03𓈒:  18yo�
 
 ${\color{#ff0056}\text{✦ : Ren !   ISFP , („ᵕᴗᵕ„) }}$
 
+${\color{#ff0056}\text{✦ : if youre from TFC area do NOT interact fi you support/like darthsuki.}}$
+
 </div>
 
 <div align="center">
