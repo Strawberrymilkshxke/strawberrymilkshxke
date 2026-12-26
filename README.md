@@ -2,11 +2,17 @@
 
  <div align="center">
   
-<img src="https://pbs.twimg.com/media/HaVzhDiXQAAwIDV?format=jpg&name=large" width="250">
+<img src="https://pbs.twimg.com/media/HaVzhDiXQAAwIDV?format=jpg&name=large" width="450">
 
- ${\color{#ff0056}\text{◞   ꒰  Art made by @MagnusWasHere !}}$
+ ${\color{#ff0056}\text{◞   ഒ·˚  Art made by @MagnusWasHere (˶>⩊<˶)!}}$
  
  </div>
+
+ <div align="center">
+ 
+<img src="https://64.media.tumblr.com/dd83ff8ad7886f8bd55a3c98750b76f3/550a5c3e9da0a14e-e4/s640x960/b0f4e6b81914e0d0be1df2f543fb3872c40acef6.gifv" width="500">
+
+</div>
  
 <div align="center">
  
