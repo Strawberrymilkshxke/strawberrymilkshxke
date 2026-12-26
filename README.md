@@ -2,7 +2,7 @@
 
  <div align="center">
   
-<img src="https://pbs.twimg.com/media/HaVzhDiXQAAwIDV?format=jpg&name=large" width="450">
+<img src="https://pbs.twimg.com/media/HaVzhDiXQAAwIDV?format=jpg&name=large" width="400">
 
  ${\color{#ff0056}\text{◞   ഒ·˚  Art made by @MagnusWasHere (˶>⩊<˶)!}}$
  
