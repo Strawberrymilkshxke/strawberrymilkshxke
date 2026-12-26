@@ -1,8 +1,8 @@
  <img src="https://64.media.tumblr.com/2d4894d08f4855c3ee2d95cdefa7487e/4ab9a8694513e790-c8/s2048x3072/2ee99fde919b06a19fc55683ce5a09b71fa6178e.pnj" width="1000">
 
  <div align="center">
-<img src="https://github.com/user-attachments/assets/2abc7048-ae91-473e-98ed-f5a2847480a8" width="250">
- 
+<img src="https://pbs.twimg.com/media/HaVzhDiXQAAwIDV?format=jpg&name=large" width="250">
+ ${\color{#ff0056}\text{◞   ꒰  Art made by @MagnusWasHere !}}$
  </div>
  
 <div align="center">
@@ -68,6 +68,11 @@ ${\color{#ff0056}\text{I use Yumeshipping as coping-mechanism. My F/Os give me s
  
 [<img src="https://github.com/user-attachments/assets/8ba7a4a1-ae80-45b8-a928-c277720ea83b" width="350">](https://strawberrymilkshxke.atabook.org) <img src="https://github.com/user-attachments/assets/9b6573e8-e643-4f0d-bda2-f869895f068b" width="250">
 </div>
+
+<div align="center">
+<img src="https://github.com/user-attachments/assets/2abc7048-ae91-473e-98ed-f5a2847480a8" width="250">
+ 
+ </div>
 
 <img src="https://github.com/user-attachments/assets/6b4f400d-c7f4-4254-8cc9-18367f400f5e" width="1000">
 
