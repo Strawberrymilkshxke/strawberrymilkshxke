@@ -4,7 +4,7 @@
   
 <img src="https://pbs.twimg.com/media/HaVzhDiXQAAwIDV?format=jpg&name=large" width="400">
 
- ${\color{#ff0056}\text{◞   ഒ·˚  Art made by @MagnusWasHere (˶>⩊<˶)!}}$
+ ${\color{#ff0056}\text{◞   ഒ·˚  Art of doctor x ren made by @MagnusWasHere (˶>⩊<˶)!}}$
  
  </div>
 
